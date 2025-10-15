@@ -1,0 +1,27 @@
+.appbar {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+.appbar-link {
+    padding-left: 20px;
+    padding-right: 20px;
+    position: relative;
+}
+
+.Dropdown-menu {
+    position: absolute;
+    left: 0;
+    z-index: 10;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.Dropdown-item {
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}

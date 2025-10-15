@@ -1,0 +1,32 @@
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+    width: 50%;
+}
+
+.footer-links-row {
+    display: flex;
+}
+
+.footer-links-content {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.footer-links-content h2 {
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.footer-links-content a {
+    width: fit-content;
+}
+
+@media (max-width: 750px) {
+    .footer-links-row {
+        flex-direction: column;
+        row-gap: 50px;
+    }
+}
